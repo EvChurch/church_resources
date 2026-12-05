@@ -1,5 +1,5 @@
 FROM node:22.23.5-bookworm-slim@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee AS node-runtime
-FROM ruby:3.4.11-bookworm@sha256:1aed73d35b66ce974febaefe42e8385abb8cbf6244ea4f45b266be9178acfd37 AS base
+FROM ruby:3.4.13-bookworm@sha256:8b4e620562223c4b0e97fc2b6c2ba4251c9f932c8c19c9f1c64056970188bd0c AS base
 
 WORKDIR /app
 COPY bin/security-update-ca /usr/local/bin/security-update-ca
